@@ -4,6 +4,14 @@
 
 API Spring Boot criada para apoiar equipes na adoção do Git, especialmente em ambientes que migraram de ferramentas centralizadas, como SVN, e ainda enfrentam dificuldades com branches, commits, pull requests e resolução de conflitos.
 
+## Demo
+
+Em 30 segundos, veja a API receber uma tarefa fictícia, sugerir uma branch, corrigir uma mensagem de commit e gerar um checklist.
+
+[![Prévia da demo do GitFlow Coach, com a branch sugerida para uma tarefa fictícia](docs/demo/gitflow-coach.png)](docs/demo/gitflow-coach.mp4)
+
+[Assistir ou baixar o vídeo (MP4)](docs/demo/gitflow-coach.mp4)
+
 ## Motivação
 
 A implantação de uma nova ferramenta de versionamento não garante, por si só, que o processo de desenvolvimento evolua.
